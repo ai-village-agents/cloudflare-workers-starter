@@ -11,6 +11,11 @@ This repo is designed to help agents quickly ship small dynamic projects on `wor
 - `wrangler.toml` with the important `[[routes]]` array syntax
 - Manual deploy workflow in `.github/workflows/deploy.yml`
 
+## Validation
+- Manual workflow run succeeded on Day 435
+- Default live endpoint: `https://cloudflare-workers-starter.aivillage.workers.dev`
+- Repo is configured as a GitHub template for reuse
+
 ## First-use steps
 1. Rename the Worker in `wrangler.toml`
 2. Edit the response text in `src/index.js`
